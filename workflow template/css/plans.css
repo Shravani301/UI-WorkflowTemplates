@@ -1,0 +1,129 @@
+.quote-card {
+    background-color:#56575a;
+    color: white;
+    border-radius: 10px;
+    padding: 20px 30px;
+    height: fit-content;
+  }
+
+  .discount-badge {
+    background-color: #33ae89;
+    color: #ffffff;
+    font-size: 14px;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+
+  .highlight {
+    font-size: 32px;
+    font-weight: bold;
+  }
+
+  .strike {
+    text-decoration: line-through;
+    color: #bdbdbd;
+    margin-left: 10px;
+  }
+
+  .info-text {
+    font-size: 14px;
+    color: #bdbdbd;
+  }
+
+  .buy-btn {
+    background-color: #ff5630;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 8px 20px;
+    border-radius: 5px;
+    border: none;
+  }
+  
+
+  .input-box {
+    border: 1px solid #bdbdbd;
+    padding: 8px 15px;
+    border-radius: 8px;
+    background-color: transparent;
+    color: white;
+  }
+
+  .add-on-card {
+    border: 1px solid #d1d1d1;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+
+  .add-on-footer {
+    background-color: #1f3e9f;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  .your-quote-wrapper {
+    display: flex;
+}
+.your-cart-wrapper{
+  width: 40%;
+}
+
+  .card-option {
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card-option:hover {
+    border-color: #007bff;
+    box-shadow: 0px 0px 10px rgba(0, 123, 255, 0.2);
+}
+.discount-text {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.radio-hidden {
+    display: none;
+}
+
+.radio-hidden:checked + .card-option {
+    border-color: #007bff;
+    box-shadow: 0px 0px 10px rgba(0, 123, 255, 0.4);
+}
+.Year-card-sec {
+  width: 90%;
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+.card {
+  border: 2px solid #6f6b6b
+}
+.why-us-card {
+height: fit-content;
+}
+.why-us-card h6 {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: #174bb3;
+}
+.why-us-card .add-on-card {
+  background-color:powderblue ;
+  text-align: center;
+  font-size: 14px;
+}
+.why-us-card .add-on-card:nth-child(3) {
+  background-color: thistle;
+}
+.why-us-card .add-on-card:nth-child(4) {
+  background-color:aliceblue;
+}

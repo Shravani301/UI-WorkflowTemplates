@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!-- Required meta tags -->
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <!-- Bootstrap CSS -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+   <link rel="stylesheet" href="./css/style.css" />
+   <link rel="stylesheet" href="./css/plans.css" />
+   <link rel="preconnect" href="https://fonts.googleapis.com" />
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+   <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet" />  
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+   <title>Mozart Insurance</title>
+   <nav class="navbar navbar-light shadow" >
+      <div class="container-fluid">
+         <a class="navbar-brand d-flex" href="/">
+            <img src="./images/logo.png" alt="" width="50" height="auto" class="d-inline-block align-text-top"/>
+            <span class="align-self-center">Mozart Insurance</span>
+         </a>
+         <div class="">
+            <!-- Progress Bar Container -->
+            <div class="progress " style="height: 20px; width: 300px;">
+              <div class="progress-bar bg-primary target" role="progressbar" style="width: 75%;" aria-valuenow="81" aria-valuemin="0" aria-valuemax="100">
+               We achieved our goal 81%
+              </div>
+            </div>
+            <div class="">
+            <div class="progress-circle me-4 d-none " style="--progress: 75%;">
+               <span>75%</span>
+             </div>
+            </div>
+          </div>
+      </div>
+   </nav>
+</head>
+<div class="d-flex ">
+   <!-- Sidebar -->
+   <div class="sidebar-wrapper">
+   <div class="sidebar d-flex flex-column align-items-center ">
+      <ul class="nav flex-column w-100">
+        <li class="nav-item">
+          <a href="#" class="nav-link d-flex align-items-center" onclick="showContent('home')">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link d-flex align-items-center" onclick="showContent('profile')">
+            <i class="fas fa-user"></i>
+            <span>Profile</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link d-flex align-items-center" onclick="showContent('settings')">
+            <i class="fas fa-cog"></i>
+            <span>Settings</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link d-flex align-items-center" onclick="showContent('messages')">
+            <i class="fas fa-envelope"></i>
+            <span>Messages</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link d-flex align-items-center" onclick="showContent('logout')">
+            <i class="fas fa-sign-out-alt"></i>
+            <span>Logout</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    
+    </div>
+
+    
+   
+
+      <div id="home" class="content p-2 p-lg-4  active ">
+         <div class="w-100 ">
+            <!-- Progress Bar -->
+             <div class="progress" style="height: 15px">
+               <div id="progress-bar" class="progress-bar" role="progressbar" style="width: 0%" aria-valuenow="0"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <span class="d-none"></span>
+               </div>
+            </div>
+            <div class="stepper mt-1">
+               <div id="step1Label" class="step active">Leads</div>
+               <div id="step2Label" class="step">Quote</div>
+               <div id="step3Label" class="step">Insurance Details</div>
+               <div id="step2Label" class="step">Health & Lifestyle</div>
+               <div id="step2Label" class="step">Additional Info</div>
+               <div id="step2Label" class="step">Summary</div>
+               <div id="step2Label" class="step">Declaration</div>
+               <div id="step2Label" class="step">Payment</div>
+               <div id="step2Label" class="step">Confirmation</div>
+            </div>
+            <div class="bg-color mt-4">
+               <div class="container py-2">
+                  <div class="form-container d-flex justify-content-between">
+                     <!-- Step 1 -->
+                     <div class="step-content active ">
+                        
+                        <div class="Personal-details-wrapper">
+                           <div>
+                              <h6>Personal Details</h6>
+                              <p>Are you a PEP (Politically Exposed Person) or relative of PEP?</p>
+                              <div class="d-flex gap-3">
+                                 <div class="radio-form-checkform-check ">
+                                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                                    <label class="form-check-label" for="flexRadioDefault1">Yes
+                                    </label>
+                                 </div>
+                                 <div class="radio-form-checkform-check">
+                                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2"
+                                       checked>
+                                    <label class="form-check-label" for="flexRadioDefault2">No
+                                    </label>
+                                 </div>
+                              </div>
+                              <div class="col-12 my-4 d-flex flex-wrap  gap-2 md-gap-3">
+                                 <div class="col-12 col-md-2 ">
+                                    <div class="form-floating">
+                                       <select class="form-select" id="gender" aria-label="Select Gender">
+                                          <option selected disabled>Select Salutation </option>
+                                          <option value="male">Mr</option>
+                                          <option value="female">Mrs</option>
+                                          <option value="other">Ms</option>
+                                          <option value="other">Dr</option>
+                                       </select>
+                                       <label for="gender">Salutation </label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-md-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Frist Name</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Middle Name</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Last Name</label>
+                                    </div>
+                                 </div>
+                                 <div class=" col-12 col-md-2">
+                                    <div class="form-floating">
+                                       <select class="form-select" id="gender" aria-label="Select Gender">
+                                          <option selected disabled>Select Gender</option>
+                                          <option value="male">Male</option>
+                                          <option value="female">Female</option>
+                                          <option value="other">Other</option>
+                                       </select>
+                                       <label for="gender">Gender</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Age</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Email Address</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Mobile Number</label>
+                                    </div>
+                                 </div>
+      
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name"> Address 1 </label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name"> Address 2</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name"> Address 3</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-2">
+                                    <div class="form-floating">
+                                       <select class="form-select" id="gender" aria-label="Select Gender">
+                                          <option selected disabled>Select ID Type</option>
+                                          <option value="male">Passport</option>
+                                          <option value="female">Driving License</option>
+                                          <option value="other">Voter ID</option>
+                                       </select>
+                                       <label for="gender">ID Type</label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+      
+                        
+                        
+                           <button type="button" class="btn btn-primary next-step submit-btn continue-btn">
+                              Continue ›
+                           </button>
+                        </form>
+                     </div>
+                     <!-- Step 2 -->
+                     <div class="step-content  animate__animated animate__fadeIn">
+                        <form id="step2" class="my-4">
+                           <div class="Personal-details-wrapper">
+                              <div>
+                                 <h6>Health Add On</h6>
+                                 <div class="form-check-wrapper medical-history-wrapper">
+                                    <div class="form-check">
+                                       <input class="form-check-input" type="checkbox" id="customCheckbox2">
+                                       <label class="form-check-label" for="customCheckbox2">Personal Accident</label>
+                                    </div>
+                                    <div class="form-check">
+                                       <input class="form-check-input" type="checkbox" id="customCheckbox3">
+                                       <label class="form-check-label" for="customCheckbox3">Durable Equipment Cover</label>
+                                    </div>
+                                    <div class="form-check">
+                                       <input class="form-check-input" type="checkbox" id="customCheckbox4">
+                                       <label class="form-check-label" for="customCheckbox4">Second Medical Opinion for listed
+                                          Major Illness</label>
+                                    </div>
+                                    <div class="form-check">
+                                       <input class="form-check-input" type="checkbox" id="customCheckbox5">
+                                       <label class="form-check-label" for="customCheckbox5">Critical Illness</label>
+                                    </div>
+                                    <div class="form-check">
+                                       <input class="form-check-input" type="checkbox" id="customCheckbox6">
+                                       <label class="form-check-label" for="customCheckbox6">Asthma</label>
+                                    </div>
+                                    <div class="form-check">
+                                       <input class="form-check-input" type="checkbox" id="customCheckbox7">
+                                       <label class="form-check-label" for="customCheckbox7">Annual Screening Package</label>
+                                    </div>
+                                    <div class="form-check">
+                                       <input class="form-check-input" type="checkbox" id="customCheckbox8">
+                                       <label class="form-check-label" for="customCheckbox8">Per Claim Deductible Cover </label>
+                                       </label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="Personal-details-wrapper">
+                              <div>
+                                 <h6 class="mb-4">Optional Covers</h6>
+                                 <div class="form-check-wrapper medical-history-wrapper">
+                                    <div class="form-check">
+                                       <input class="form-check-input" type="checkbox" id="Vaccine">
+                                       <label class="form-check-label" for="Vaccine">Vaccine Cover</label>
+                                    </div>
+                                    <div class="form-check">
+                                       <input class="form-check-input" type="checkbox" id="Tele">
+                                       <label class="form-check-label" for="Tele">Tele-OPD Consultation</label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="d-flex  justify-content-end">
+                              <button type="button" class="btn btn-secondary prev-step previous-btn me-2">
+                                 Previous
+                              </button>
+                              <button type="button" class="btn btn-primary next-step submit-btn continue-btn">
+                                 Continue ›
+                              </button>
+                           </div>
+                        </form>
+                     </div>
+                     <!-- Step 3 -->
+                     <div class="step-content  animate__animated animate__fadeIn">
+                        <form id="step3" class="">
+                           <div class="Personal-details-wrapper">
+                              <div>
+                                 <h6>Existing Policy</h6>
+                                 <p> Do you have any existing insurance policy?</p>
+                                 <div class="d-flex gap-3">
+                                    <div class="radio-form-check ">
+                                       <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                                       <label class="form-check-label" for="flexRadioDefault1">Yes
+                                       </label>
+                                    </div>
+                                    <div class="radio-form-check">
+                                       <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2"
+                                          checked>
+                                       <label class="form-check-label" for="flexRadioDefault2">No
+                                       </label>
+                                    </div>
+                                 </div>
+                                 <div class="mt-4 d-flex flex-wrap  gap-2">
+                                    <div class="form-floating col-12 col-sm-3 mb-">
+                                       <input type="date" class="form-control fs-8" id="datePicker" placeholder="Select a date">
+                                       <label for="datePicker">Select a Date</label>
+                                    </div>
+                                    <div class="form-floating col-12 col-sm-3 ">
+                                       <input type="text" class="form-control" id="floatingInput" placeholder="Enter your name">
+                                       <label for="floatingInput">Enter your name</label>
+                                    </div>
+                                    <button type="button" class="btn btn-primary next-step submit-btn">Verify KYC</button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="Personal-details-wrapper">
+                              <div class="select-members">
+                                 <div class="member-selection-wrapper d-flex flex-wrap mb-4">
+                                    <div class="member-selection ">
+                                       <div class="member-selection__block d-flex">
+                                          <img src="./images/men-icon.png" alt="Child" width="80px" />
+                                          <span class="">self</span>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="col-sm-12 my-4 d-flex flex-wrap gap-3">
+                                 <div class="col-12 col-sm-2">
+                                    <div class="form-floating">
+                                       <select class="form-select" id="gender" aria-label="Select Gender">
+                                          <option selected disabled>Select Salutation </option>
+                                          <option value="male">Mr</option>
+                                          <option value="female">Mrs</option>
+                                          <option value="other">Ms</option>
+                                          <option value="other">Dr</option>
+                                       </select>
+                                       <label for="gender">Salutation </label>
+                                    </div>
+                                 </div>
+      
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Frist Name</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Middle Name</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Last Name</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-2">
+                                    <div class="form-floating">
+                                       <select class="form-select" id="gender" aria-label="Select Gender">
+                                          <option selected disabled>Select Gender</option>
+                                          <option value="male">Male</option>
+                                          <option value="female">Female</option>
+                                          <option value="other">Other</option>
+                                       </select>
+                                       <label for="gender">Gender</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Age</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Email Address</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Mobile Number</label>
+                                    </div>
+                                 </div>
+      
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Correspondence Address 1 </label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Correspondence Address 2</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Correspondence Address 3</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-2">
+                                    <div class="form-floating">
+                                       <select class="form-select" id="gender" aria-label="Select Gender">
+                                          <option selected disabled>Select ID Type</option>
+                                          <option value="male">Passport</option>
+                                          <option value="female">Driving License</option>
+                                          <option value="other">Voter ID</option>
+                                       </select>
+                                       <label for="gender">ID Type</label>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div>
+                              </div>
+                           </div>
+                           <div class="d-flex justify-content-end ">
+                              <button type="button" class="btn btn-secondary prev-step previous-btn me-2">
+                                 Previous
+                              </button>
+                              <button type="button" class="btn btn-primary next-step submit-btn">
+                                 Continue ›
+                              </button>
+                           </div>
+                        </form>
+                     </div>
+      
+                     <!-- Step 4 -->
+                     <div class="step-content animate__animated animate__fadeIn">
+                        <form id="step4" class="">
+                           <div class="Personal-details-wrapper">
+                              <div>
+                                 <h6>Health Add On</h6>
+                                 <div class="mt-4">
+                                    <p style="font-size: 12px;">1. Have you ever been diagnosed with /advised / taken treatment
+                                       or observation is suggested or undergone any investigation or consulted a doctor or
+                                       undergone or advised surgery or hospitalized for any one or more from the following? If
+                                       YES then please mention Details in the additional information section below</p>
+                                    <button type="button" class="btn btn-primary next-step submit-btn w-4">
+                                       Select
+                                    </button>
+                                 </div>
+                                 <div class="mt-4">
+                                    <p style="font-size: 12px;">2. Has any of the Proposed to be Insured been hospitalized/
+                                       recommended to take investigations/medication or has been under any prolonged treatment/
+                                       undergone surgery for any illness/injury other than for childbirth/minor injuries?</p>
+                                    <button type="button" class="btn btn-primary next-step submit-btn w-4">
+                                       Select
+                                    </button>
+                                 </div>
+                                 <div class="mt-4">
+                                    <p style="font-size: 12px;">3. Has any of the Proposed to be Insured have been
+                                       suffering/suffered from Covid-19 disease?</p>
+                                    <button type="button" class="btn btn-primary next-step submit-btn w-4">
+                                       Select
+                                    </button>
+                                 </div>
+                                 <div class="mt-4">
+                                    <p style="font-size: 12px;">4. Do you consume any of the following substances?(if yes, please
+                                       mention the quantity)</p>
+                                    <button type="button" class="btn btn-primary next-step submit-btn w-4">
+                                       Select
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="d-flex justify-content-end">
+                              <button type="button" class="btn btn-secondary prev-step previous-btn me-2">
+                                 Previous
+                              </button>
+                              <button type="button" class="btn btn-primary next-step submit-btn continue-btn">
+                                 Continue ›
+                              </button>
+                           </div>
+                        </form>
+                     </div>
+                     <!-- Step 5 -->
+                     <div class="step-content animate__animated animate__fadeIn">
+                        <form id="step5" class="">
+                           <div class="">
+                              <div class="Personal-details-wrapper">
+                                 <div>
+                                    <h6>Nominee Details</h6>
+                                    <div class="col-sm-12 my-4 d-flex flex-wrap gap-3">
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Frist Name</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Middle Name</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Last Name</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-2">
+                                          <div class="form-floating">
+                                             <select class="form-select" id="gender" aria-label="Select Gender">
+                                                <option selected disabled>Select Gender</option>
+                                                <option value="male">Male</option>
+                                                <option value="female">Female</option>
+                                                <option value="other">Other</option>
+                                             </select>
+                                             <label for="gender">Gender</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Age</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Email Address</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Mobile Number</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-2">
+                                          <div class="form-floating">
+                                             <select class="form-select" id="gender" aria-label="Select Gender">
+                                                <option selected disabled>Select ID Type</option>
+                                                <option value="male">Passport</option>
+                                                <option value="female">Driving License</option>
+                                                <option value="other">Voter ID</option>
+                                             </select>
+                                             <label for="gender">ID Type</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name"> Address 1 </label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name"> Address 2</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name"> Address 3</label>
+                                          </div>
+                                       </div>
+      
+                                    </div>
+                                 </div>
+                              </div>
+      
+                              <div class="Personal-details-wrapper">
+                                 <div>
+                                    <h6>Bank Account Details</h6>
+                                    <div class="col-sm-12 my-4 d-flex flex-wrap gap-3">
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Account Holder Name </label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Account No </label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-2">
+                                          <div class="form-floating">
+                                             <select class="form-select" id="gender" aria-label="Select Gender">
+                                                <option selected disabled>Select Account Type</option>
+                                                <option value="male">Savings</option>
+                                                <option value="female">Current</option>
+                                             </select>
+                                             <label for="gender">Account Type *</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-2">
+                                          <div class="form-floating">
+                                             <select class="form-select" id="gender" aria-label="Select Gender">
+                                                <option selected disabled>ICIC</option>
+                                                <option value="male">Axis</option>
+                                                <option value="female">SBI</option>
+                                             </select>
+                                             <label for="gender">Bank Name</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Bank City</label>
+                                          </div>
+                                       </div>
+      
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">Bank Branch</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">IFSC Code</label>
+                                          </div>
+                                       </div>
+                                       <div class="col-12 col-sm-3">
+                                          <div class="form-floating">
+                                             <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                             <label for="name">MICR Code</label>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+      
+                              <div class="d-flex justify-content-end ">
+                                 <button type="button" class="btn btn-secondary prev-step previous-btn me-2">
+                                    Previous
+                                 </button>
+                                 <button type="button" class="btn btn-primary next-step submit-btn continue-btn">
+                                    Continue ›
+                                 </button>
+                              </div>
+                           </div>
+                        </form>
+                     </div>
+                     <!-- Step 6-->
+                     <div class="step-content animate__animated animate__fadeIn">
+                        <form id="step6" class="">
+                           <div class="Personal-details-wrapper policy">
+                              <div>
+                                 <h6>Policy Summary</h6>
+                              </div>
+                              <div class="d-flex  justify-content-between gap-2 md-gap-4">
+                                 <div class="">
+                                    <p>Members</p>
+                                    <p class="fw-bold">Self</p>
+                                 </div>
+                                 <div>
+                                    <p>Policy</p>
+                                    <p class="fw-bold">Activ One Max</p>
+                                 </div>
+                                 <div>
+                                    <p>Premium</p>
+                                    <p class="fw-bold">5000</p>
+                                 </div>
+                                 <div>
+                                    <p>Cover</p>
+                                    <p class="fw-bold">700000</p>
+                                 </div>
+                                 <div>
+                                    <p>Tenure</p>
+                                    <p class="fw-bold">2years</p>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="Personal-details-wrapper">
+                              <div>
+                                 <h6>Contact Details</h6>
+                              </div>
+                              <div class="col-sm-12 my-4 d-flex flex-wrap gap-3">
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Address</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Contact</label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="d-flex justify-content-end  ">
+                              <button type="button" class="btn btn-secondary prev-step previous-btn me-2">
+                                 Previous
+                              </button>
+                              <button type="button" class="btn btn-primary next-step submit-btn continue-btn">
+                                 Continue ›
+                              </button>
+                           </div>
+                        </form>
+                     </div>
+                     <!-- Step 7-->
+                     <div class="step-content animate__animated animate__fadeIn">
+                        <form id="step7" class="">
+                           <div class="Personal-details-wrapper">
+                              <div>
+                                 <h6>Declaration & Authorization</h6>
+                              </div>
+                              <div>
+                                 <p style="font-size: 12px;">I hereby declare, on my behalf and on behalf of all persons proposed
+                                    to be insured, that the above statements, answers and/ or particulars given by me are true
+                                    and complete in all respects to the best of my knowledge and that I am authorized to propose
+                                    on behalf of these other persons.
+                                    </br></br>
+                                    I understand that the information provided by me will form the basis of the insurance policy,
+                                    is subject to the Board approved underwriting policy of the insurer and that the policy will
+                                    come into force only after full payment of the premium chargeable.
+                                    </br></br>
+                                    I further declare that I will notify in writing any change occurring in the occupation or
+                                    general health of the life to be insured/proposer after the proposal has been submitted but
+                                    before communication of the risk acceptance by the company.
+                                    </br></br>
+                                    I declare that I consent to the company seeking medical information from any doctor or
+                                    hospital who/which at any time has attended on the person to be insured/proposer or from any
+                                    past or present employer concerning anything which affects the physical or mental health of
+                                    the personto be insured/proposer and seeking information from any insurer to whom an
+                                    application for insurance on the person to be insured/proposer has been made for the purpose
+                                    of underwriting the proposal and/or claim settlement.
+                                    </br></br>
+                                    I authorize the company to share information pertaining to my proposal including the medical
+                                    records of the insured/ proposer for the sole purpose of underwriting the proposal and/or
+                                    claims settlement and with any Governmental and/or Regulatory authority.
+                                    </br></br>
+                                    I hereby confirm that the premium for the above referred policy has been paid by me/ Insured/
+                                    proposed insured from my/ our own funds / credit/debit card held in my/ our name and not by
+                                    any third party which is not covered under the insurance policy/ proposed insurance policy. I
+                                    hereby undertake to indemnify and hold ABHIC harmless against any cost/expenses/ liability
+                                    coming to ABHIC in this regard.
+                                    </br></br>
+                                    I hereby give consent to and authorize Aditya Birla Health Insurance Company to make welcome
+                                    calls, service calls or any other communication (electronic or otherwise, including WhatsApp)
+                                    with respect to the proposed or existing policy of the Company from time to time.
+                                    </br></br>
+                                    I hereby confirm that the features of the Activ Health Health Insurance Product and Plan
+                                    selected by me and all other documents incidental to health insurance have been explainedto
+                                    me and I have understood the same.</p>
+                              </div>
+                           </div>
+                           <div class="d-flex justify-content-end  ">
+                              <button type="button" class="btn btn-secondary prev-step previous-btn me-2">
+                                 Previous
+                              </button>
+                              <button type="button" class="btn btn-primary next-step submit-btn continue-btn">
+                                 Continue ›
+                              </button>
+                           </div>
+                        </form>
+                     </div>
+      
+                     <div class="step-content animate__animated animate__fadeIn">
+                        <form id="step8" class="">
+                           <div class="Personal-details-wrapper">
+                              <div>
+                                 <h6>Share Payment Link</h6>
+                              </div>
+                              <div class="col-sm-12 my-4 d-flex flex-wrap gap-3">
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Customer Mobile Number</label>
+                                    </div>
+                                 </div>
+                                 <div class="col-12 col-sm-3">
+                                    <div class="form-floating">
+                                       <input type="text" class="form-control" id="name" placeholder="Your Name" />
+                                       <label for="name">Email Address </label>
+                                    </div>
+                                 </div>
+                                 <button type="button" class="btn btn-primary next-step submit-btn w-4">
+                                    Send Link
+                                 </button>
+                              </div>
+                              <h6>Make payment online</h6>
+                              <div class="form-check-wrapper medical-history-wrapper d-flex mt-4">
+                                 <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="Online">
+                                    <label class="form-check-label" for="Online">Online <span
+                                          class="faster-process">Faster process</span></label>
+                                 </div>
+                                 <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="Offline">
+                                    <label class="form-check-label" for="Offline">Offline</label>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="d-flex justify-content-end  ">
+                              <button type="button" class="btn btn-secondary prev-step previous-btn me-2">
+                                 Previous
+                              </button>
+                              <button type="button" class="btn btn-primary next-step submit-btn continue-btn">
+                                 Continue ›
+                              </button>
+                           </div>
+                        </form>
+                     </div>
+                     <div class="step-content animate__animated animate__fadeIn">
+                        <form id="step9" class="">
+                           <div class="Personal-details-wrapper">
+                              <div class="success-msg">
+                                 <img clas="me-auto" src="./images/thank.gif">
+                                 <p style="font-weight: 600;">Congratulations! Policy Application Created Successfully.</p>
+                                 <p style="font-size: 12px;">Jorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+                                    vulputate libero et velit interdum, ac aliquet odio mattis.</p>
+                              </div>
+                           </div>
+                        </form>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            
+            </div>
+      </div>
+      <div id="profile" class="content  p-2 p-lg-4   d-none">
+        <h2>Profile</h2>
+      </div>
+      <div id="settings" class="content  p-2 p-lg-4   d-none">
+        <h2>Settings</h2>
+      </div>
+      <div id="messages" class="content  p-2 p-lg-4   d-none">
+        <h2>Messages</h2>
+      </div>
+      <div id="logout" class="content p-2 p-lg-4  d-none">
+        <h2>Logout</h2>
+      </div>
+    </div>
+
+   <!-- Main Content Area -->
+ 
+ </div>
+   
+
+<body>
+   
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"></script>
+   <script src="./js/custom.js"></script>
+
+   <script>
+      function showContent(id) {
+        // Hide all content sections
+        document.querySelectorAll('.content').forEach(content => {
+          content.classList.add('d-none');
+        });
+    
+        // Show the selected content section
+        document.getElementById(id).classList.remove('d-none');
+      }
+    
+      document.getElementById('BuynowBtn').addEventListener('click', function() {
+        const homeDiv = document.getElementById('home');
+        homeDiv.style.display = homeDiv.style.display === 'none' ? 'block' : 'none';
+        const planswrapper = document.getElementById('planswrapper');
+        planswrapper.style.display = planswrapper.style.display === 'block' ? 'none' : 'block';
+    
+      });
+    
+      // Show/hide the planswrapper div
+      document.getElementById('plansWrapper').addEventListener('click', function() {
+        const plansDiv = document.getElementById('planswrapper');
+        plansDiv.style.display = plansDiv.style.display === 'none' ? 'block' : 'none';
+        const GetQuote = document.getElementById('getquote');
+        GetQuote.style.display = GetQuote.style.display === 'block' ? 'none' : 'block';
+      });
+    </script>
+</body>
+</html>

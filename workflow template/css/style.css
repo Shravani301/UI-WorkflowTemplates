@@ -1,0 +1,512 @@
+body{
+
+    font-family: "Poppins", serif;
+}
+h1,h2,h3,h4,h5,h5{
+  color: #253858;
+}
+p {
+  margin-bottom: 0.2rem;
+}
+.stepper {
+  display: flex;
+  justify-content: space-between;
+}
+.step {
+  color: #253858;
+  text-align: center;
+  width: 33%;
+  font-size: 14px;
+}
+.step.active {
+  color: #253858;
+}
+.progress-bar{
+    background: rgb(131,246,131);
+    background: linear-gradient(173deg, rgba(131,246,131,1) 0%, rgba(35,140,69,1) 100%);
+}
+.progress-bar span {
+    width: 100%;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+  }
+  .step-content {
+    display: none;
+    margin: 0 auto;
+  }
+  .step-content.active {
+    display: block;
+  }
+  .img-sec,.step-content{
+    width: 100%;
+  }    
+  .img-sec img{
+   border-radius: 3rem;
+  }
+  a.navbar-brand.d-flex span{
+    font-size: 26px;
+    font-weight: 600;
+    font-family: "Poppins", serif;
+    background:rgba(35, 51, 140, 1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  }
+  .submit-btn{
+    padding: 10px 20px;
+    background-color: #ff5630;
+    color: #fff;
+    border-radius: 8px;
+    border: none;
+    font-weight: 500;
+    display: block;
+    width: auto;
+  }
+  .submit-btn:hover{
+    background-color: #d03310;
+
+  }
+  .previous-btn{
+    padding: 15px 20px;
+    background-color: #efefef;
+    color: #000;
+    border-radius: 8px;
+    border: none;
+    font-weight: 500;
+  }
+  .previous-btn:hover{
+    background-color: #d7d7d7;
+    color: #000;
+  }
+  .step-content h5{
+    font-size:32px;
+    color: #253858;
+  }
+  .step-content p{
+    color: #253858;
+  }
+  .form-label{
+    color: #253858;
+  }
+  .toggle-container {
+    display: inline-flex;
+    align-items: center;
+    border: 2px solid #38b37e;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 21%;
+    height: auto;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0 auto;
+}
+
+/* Hide the original radio buttons */
+.toggle-container input[type="radio"] {
+    display: none;
+}
+
+/* Labels styled as the switch options */
+.toggle-container label {
+    flex: 1;
+    padding: 9px 18.6px;
+    text-align: center;
+    cursor: pointer;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Default background */
+.toggle-container label:nth-child(1) {
+    border-right: 1px solid #333;
+}
+
+.member-selection {
+    width: 12rem;
+    margin-top: 1rem;
+}
+.member-selection-wrapper {
+    gap: 15px;
+}
+.member-selection__block{
+    background-color: #fff;
+    width: 100%;
+    border-radius: 12px;
+    color:#000;
+    font-weight: 500;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border: 1px solid #b3bac5;
+    padding: 0.5rem;
+}
+.member-selection__block:hover{
+    box-shadow: 0 6px 16px #36b37e26, 0 0 0 2px #36b37e;
+    color: #36b37e;
+    font-weight: 500;
+}
+.member-selection__block img{
+    width: 25%;
+    border-radius: 12px;
+    filter: grayscale(100%);
+}
+.member-selection__block span{
+align-self: center;
+font-size: 14px;
+}
+.step2{
+width: 25rem;
+}
+.form-control{
+  border-radius: 8px;
+  border: 1px solid #d7d5e2;
+  height: 45px;
+}
+.form-check-wrapper{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.form-check-input {
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 0.25rem;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+
+/* Checkbox checked state */
+.form-check-input:checked {
+  background-color: #36b37e;
+  border-color: #36b37e;
+}
+
+/* Checkbox animation and shadow */
+.form-check-input:checked:focus {
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+}
+
+/* Label customization */
+.form-check-label {
+  font-weight: 500;
+  font-size: 14px;
+  margin-left: 0.5rem;
+  transition: color 0.3s;
+  margin-top: 0.2rem;
+  color: #253858;
+}
+/* Label color when checkbox is checked */
+.form-check-input:checked ~ .form-check-label {
+  color: #36b37e;
+}
+.form-select{
+  font-size: 14px;
+}
+.form-floating>.form-control:focus~label, .form-floating>.form-control:not(:placeholder-shown)~label, .form-floating>.form-select~label {
+  opacity: .65;
+  transform: scale(.85) translateY(-.5rem) translateX(.15rem);
+  top: -2px;
+}
+.form-floating>.form-control, .form-floating>.form-select{
+  height:auto;
+  line-height: 0.9;
+  padding-top: 1.5rem;
+}
+.form-floating>.form-control{
+  padding: 0.8rem .75rem;
+}
+.form-floating>label{
+  padding: 0.8rem .75rem;
+  font-size: 14px;
+  color: gray;
+}
+.form-floating>.form-select{
+  color: gray;
+}
+.form-control{
+  font-size: 14px;
+}
+.form-floating>.form-control:focus, .form-floating>.form-control:not(:placeholder-shown) {
+  padding: 0.8rem .75rem;
+}
+.form-check{
+  padding: 1rem 2rem;
+  border: 1px solid gainsboro;
+  border-radius: 12px;
+}
+label.form-check-label:checked + .form-check{
+  border: 1px solid #36b37e;
+}
+.plan-card-wrapper{
+  padding: 1.5rem 1rem;
+      border-radius: 12px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  background-color: #fff;
+  margin-bottom: 1rem;
+}
+.plan-card-wrapper .plan-card .card{
+  flex-direction: row;
+}
+.plan-card-wrapper .img-sec {
+  width: 13%;
+}
+.plan-details{
+  display: flex;
+  justify-content: space-around;
+  margin-left: 2.5rem;
+  
+}
+.cover-amount p.cover{
+  color:#7a869a;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  margin-bottom: 0;
+}
+.plan-btn-wrapper {
+  border: 1px solid #ff5630;
+  border-radius: 12px;
+  height: fit-content;
+  padding: 0px 20px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  cursor: pointer;
+}
+.plan-btn-wrapper:hover{
+background-color: #ff5630;
+}
+.plan-btn-wrapper:hover button.btn{
+  color: #fff;
+  opacity: inherit;
+}
+.plan-btn-wrapper button.btn{
+color: red;
+font-weight: 500;
+}
+.form-check-value{
+width: 12rem;
+}
+
+.medical-history-wrapper{
+  width: 100%;
+}
+.office-provides-wrapper div {
+  width: auto;
+}
+.office-provide-policy{
+  width: 26rem;
+}
+.cover-amount p.value{
+font-weight: 600;
+}
+.plan-card .p-card p {
+  margin: inherit;
+}
+.plan-card .p-card p.green {
+  color: #36b37e;
+  font-size: 12px;
+}
+.form-control:focus{
+  border-color: #408dfb;
+  box-shadow: 0 0 10px 0 rgba(13, 110, 253, .25);
+}
+.Personal-details-wrapper {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+.Personal-details-wrapper h6{
+color: #253858;
+font-size: 18px;
+}
+.faster-process{
+  background-color: #ffc107;
+  padding: 5px 10px;
+  border-radius: 1rem;
+  font-size: 8px;
+  margin-left: 1rem;
+}
+.success-msg img{
+  margin: 0 auto;
+    display: table;
+    width: 8rem;
+}
+.success-msg {
+  margin: 0 auto;
+  display: table;
+  width: 30rem;
+  text-align: center;
+}
+.continue-btn{
+  width: 16rem;
+}
+   /* Sidebar styling */
+   .sidebar {
+    width: 80px;
+    height: 90vh;
+   background-color: #234168;
+    color: white;
+    transition: width 0.3s;
+    overflow: hidden;
+    padding: 1rem;
+  }
+
+  /* Expand sidebar on hover */
+  .sidebar:hover {
+    width: 210px;
+  }
+
+  .sidebar .nav-link {
+    color: white;
+    padding: 15px;
+    white-space: nowrap;
+    justify-content: start;
+  }
+
+  /* Only show text on hover */
+  .sidebar .nav-link span {
+    opacity: 0;
+    transition: opacity 0.3s;
+    margin-left: 10px;
+  }
+
+  .sidebar:hover .nav-link span {
+    opacity: 1;
+  }
+
+  /* Center icons vertically */
+  .sidebar .nav-link i {
+    font-size: 1.5rem;
+    width: 22%;
+  }
+  .progress-bar.bg-primary.target{
+    background: linear-gradient(88deg, #0d6efd 0%, #36b37e 100%);
+  }
+   .content-section {
+      display: none;
+    }
+    .content-section.active {
+      display: block;
+    }
+    div#home {
+      overflow-y: scroll;
+      height: 90vh;
+      scroll-behavior: smooth;
+      width: 100%;
+  }
+  .progress-circle {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: conic-gradient(
+      #36b37e var(--progress, 0%),
+      #fff var(--progress, 0%)
+    );
+  }
+  .progress-circle::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #fff;
+  }
+  .progress-circle span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1rem;
+    font-weight: bold;
+  }
+@media only screen and (max-width: 600px) {
+.form-container{
+  display: block !important;
+}
+.img-sec, .step-content{
+  width: 100%;
+}
+.step-content h5 {
+  font-size: 24px;
+  margin-top: 0rem;
+  color: #253858;
+  text-align: center;
+}
+.toggle-container{
+  width: 43.9%;
+  margin: 0 auto;
+}
+.member-selection {
+  width: 9rem;
+}
+.bg-color{
+  height: auto;
+}
+.previous-btn{
+  width: 100%;
+}
+.submit-btn{
+  width: 100%;
+    border: none;
+}
+.step2{
+  width: 100%;
+}
+.plan-card-wrapper .img-sec{
+  width: 20%;
+}
+.plan-details {
+  margin-left: 0;
+}
+.medical-history-wrapper{
+  width: 100%;
+}
+.office-provide-policy{
+  width: 100%;
+}
+form#step2, form#step3, form#step4, form#step5, form#step6, form#step3 {
+  margin: 0 auto;
+  display: block;
+}
+.step{
+ display: none;
+}
+.step-content p {
+  font-size: 14px;
+}
+.Personal-details-wrapper h6 {
+  font-size: 16px;
+}
+.Personal-details-wrapper{
+  padding: 1rem;
+}
+.form-check{
+  padding: 0.5rem 0.5rem 0.5rem 2rem;
+}
+.form-check-wrapper{
+  gap: 5px;
+}
+.policy p {
+  font-size: 12px;
+}
+.success-msg{
+  width: 100%;
+}
+/* sidebar */
+.sidebar .nav-link i{
+  font-size: 1rem;
+    width: 22%;
+}
+.sidebar{
+  padding: 8px;
+  width: 55px;
+}
+.sidebar .nav-link{
+  padding: 8px;
+}
+.sidebar:hover {
+  width: 150px;
+}
+}
+
